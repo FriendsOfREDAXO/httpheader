@@ -51,7 +51,7 @@
                     <li><a href="https://gf.dev/http-headers-test" target="_blank">https://gf.dev/http-headers-test</a></li>
                     <li><a href="https://securityheaders.com" target="_blank">https://securityheaders.com</a></li>
                     <li><a href="https://observatory.mozilla.org" target="_blank">https://observatory.mozilla.org</a></li>
-                    <li><a href="https://siwecos.de" target="_blank">https://siwecos.de</a></li>
+                    <li><a href="https://eonfoundry.dev/de/tools/website-check" target="_blank">https://eonfoundry.dev/de/tools/website-check</a></li>
                     <li><a href="https://csp-evaluator.withgoogle.com" target="_blank">https://csp-evaluator.withgoogle.com</a></li>
                   </ul>
 <p>&nbsp;</p>
